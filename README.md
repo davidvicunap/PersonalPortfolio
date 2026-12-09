@@ -14,20 +14,35 @@ and **software**. This repo is the source of my personal site.
 
 ## What's on the site
 
+**`index.html` — the main portfolio**
+
 | Section | What it is |
 | --- | --- |
-| **Focus** | The four things I go deep on — AI/second brain, markets, coding, writing |
-| **Second Brain** | Interactive five-stage loop (Capture → Distill → Connect → Create → Compound) |
-| **Portfolio** | Filterable, sortable dashboard of holdings with thesis, catalysts and risks |
-| **Markets** | TradingView charts for the benchmarks I track, plus free-text symbol lookup |
-| **Research** | Published equity research, including three pieces syndicated by Yahoo Finance |
-| **Code** | The research pipeline and the stack behind it |
+| **Hero** | Who I am at a glance: Apple, Investment Edge, Capilano BBA, CFA Level I |
+| **About** | Where finance, technology and client advisory meet |
+| **Experience** | SMB Account Manager at Apple Retail; Founder & Analyst at Investment Edge |
+| **Investment Edge** | My research venture, its framework, and the three Yahoo Finance-syndicated reports |
+| **Projects** | Markets Lab, Investor Hub, AI second brain, LearnOnChain, modeling tools, Project VAM |
+| **Mindset** | The entrepreneurial principles behind the work |
+| **Education** | BBA (Capilano University), CFA Level I, certifications and skills |
+| **Contact** | Email, LinkedIn, X, Substack, GitHub |
+
+**`lab.html` — Markets Lab** (the previous site, kept intact): portfolio dashboard, TradingView
+charts, second-brain diagram and command palette.
+
+### Filling in placeholders
+
+Anything still to confirm is wrapped in `<span class="todo">…</span>` and shows as a dashed yellow
+tag. Search `index.html` for `class="todo"`.
+
+- Add `headshot.jpg` next to `index.html` to replace the "DV" monogram.
+- Add `resume.pdf` next to `index.html` and the Résumé buttons appear automatically.
 
 ---
 
 ## Tech
 
-Single static `index.html` — no framework, no build step, no trackers. Deployed straight to
+Static HTML (`index.html` + `lab.html`) — no framework, no build step, no trackers. Deployed straight to
 GitHub Pages. External dependencies are Google Fonts and TradingView chart embeds; every icon
 is an inline SVG sprite, so the page ships no icon font.
 
@@ -40,11 +55,11 @@ Features worth knowing about:
 
 ---
 
-## Editing the portfolio
+## Editing the Markets Lab portfolio
 
 Everything the Portfolio section renders — cards, table, allocation donut, summary stats, and the
 command-palette entries — is driven by a single `HOLDINGS` array in the `<script>` block of
-`index.html`. Search for `PORTFOLIO DATA`.
+`lab.html`. Search for `PORTFOLIO DATA`.
 
 ```js
 {
